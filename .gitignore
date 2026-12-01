@@ -22,12 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-!.vscode/
-!.vscode/settings.json
-!.vscode/extensions.json
 
-# dotenv environment variable files
+# variáveis de ambiente
 .env
-.env.*
-!.env.example
-.env
+
+# backup do banco (contém dados pessoais)
+backup*.sql
